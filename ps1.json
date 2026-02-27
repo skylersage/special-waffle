@@ -1,0 +1,502 @@
+[
+  {
+    "question": "Which file format can be added to a PowerPoint show?",
+    "options": [".jpg", ".gif", ".wav", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "In Microsoft PowerPoint two kind of sound effects files that can be added to the presentation are",
+    "options": [".wav files and .mid files", ".wav files and .gif files", ".wav files and .jpg files", ".jpg files and .gif files"],
+    "answer": ".wav files and .mid files"
+  },
+  {
+    "question": "Material consisting of text and numbers is best presented as",
+    "options": ["A table slide", "A bullet slide", "A title slide", "All of the above"],
+    "answer": "A table slide"
+  },
+  {
+    "question": "What is a motion path?",
+    "options": ["A type of animation entrance effect", "A method of advancing slides", "A method of moving items on a slide", "All of the above"],
+    "answer": "A method of moving items on a slide"
+  },
+  {
+    "question": "What is a slide-title master pair?",
+    "options": ["The title area and text area of a specific slide", "A slide master and title master merged into a single slide", "A slide master and title master for a specific design template", "All of the above"],
+    "answer": "A slide master and title master for a specific design template"
+  },
+  {
+    "question": "Which of the following should you use if you want all the slides in the presentation to have the same \"look\"?",
+    "options": ["The slide layout option", "Add a slide option", "Outline view", "A presentation design template"],
+    "answer": "A presentation design template"
+  },
+  {
+    "question": "In the context of animations, what is a trigger?",
+    "options": ["An action button that advances to the next slide", "An item on the slide that performs an action when clicked", "The name of a motion path", "All of the above"],
+    "answer": "An item on the slide that performs an action when clicked"
+  },
+  {
+    "question": "If you have a PowerPoint show you created and want to send using email to another teacher you can add the show to your email message as a (an)",
+    "options": ["Inclusion", "Attachment", "Reply", "Forward"],
+    "answer": "Attachment"
+  },
+  {
+    "question": "In order to edit a chart, you can",
+    "options": ["Triple click the chart object", "Click and drag the chart object", "Double click the chart object", "Click the chart object"],
+    "answer": "Double click the chart object"
+  },
+  {
+    "question": "To exit the PowerPoint",
+    "options": ["Click the application minimize button", "Click the document close button", "Double click the applications control menu icon", "Double click the document control menu icon"],
+    "answer": "Double click the applications control menu icon"
+  },
+  {
+    "question": "To preview a motion path effect using the custom animation task pane, you should",
+    "options": ["Click the play button", "Click the show effect button", "Double click the motion path", "All of the above"],
+    "answer": "Click the play button"
+  },
+  {
+    "question": "You can create a new presentation by completing all of the following except",
+    "options": ["Clicking the new button on the standard toolbar", "Clicking file, new", "Clicking file open", "Pressing ctrl + N"],
+    "answer": "Clicking file open"
+  },
+  {
+    "question": "You can embed a MS-Organization Chart in a slide by",
+    "options": ["Clicking the object command on the edit menu", "Clicking the object command on the edit menu", "Clicking the insert new slide button the standard toolbar, then double click the organization chart button on the formatting toolbar", "Clicking the MS-Organization Chart button on the standard toolbar"],
+    "answer": "Clicking the object command on the edit menu"
+  },
+  {
+    "question": "To select one hyperlink after another during a slide presentation, what do you press?",
+    "options": ["Tab", "Ctrl + K", "Ctrl + h", "All of the above"],
+    "answer": "Tab"
+  },
+  {
+    "question": "Special effects used to introduce slides in a presentation are called",
+    "options": ["Effects", "Custom animations", "Transitions", "Present animations"],
+    "answer": "Transitions"
+  },
+  {
+    "question": "You can edit an embedded organization chart object by",
+    "options": ["Clicking edit object", "Double clicking the organization chart object", "Right clicking the chart object, then clicking edit MS-Organization Chart object", "b and c both"],
+    "answer": "b and c both"
+  },
+  {
+    "question": "What is the term used when you press and hold the left mouse key and more the mouse around the slide?",
+    "options": ["Highlighting", "Dragging", "Selecting", "Moving"],
+    "answer": "Dragging"
+  },
+  {
+    "question": "Which of the following toolbars provide different options in various master views?",
+    "options": ["Common tasks toolbar", "Drawing toolbar", "Formatting toolbar", "Standard toolbar"],
+    "answer": "Common tasks toolbar"
+  },
+  {
+    "question": "How can you create a uniform appearance by adding a background image to all slides?",
+    "options": ["Create a template", "Edit the slide master", "Use the autocorrect wizard", "All of the above"],
+    "answer": "Edit the slide master"
+  },
+  {
+    "question": "How do you create speaker note pages that show the slides, related notes, and your company logo on each page?",
+    "options": ["Edit the notes master and add your company logo", "Edit the slide master and insert your company logo and notes pane", "Edit the handout master to include your company logo and one slide per page with additional note space", "All of the above"],
+    "answer": "Edit the notes master and add your company logo"
+  },
+  {
+    "question": "One way to make a PowerPoint slide display animations is to:",
+    "options": ["Select the slide in normal view; and click Format, Animation", "Click the PowerPoint window and move it around vigorously with the mouse for a manual animation effect", "Select the slide in slide sorter view, right click and choose preset animations from the shortcut menu", "PowerPoint does not have an animation feature"],
+    "answer": "Select the slide in slide sorter view, right click and choose preset animations from the shortcut menu"
+  },
+  {
+    "question": "Which of the following is not a way to cut text?",
+    "options": ["Select the text and press the delete button", "Select the text and select Edit, Cut from the menu", "Select the text and click the Cut button on the toolbar", "Select the text and press Ctrl + X"],
+    "answer": "Select the text and press the delete button"
+  },
+  {
+    "question": "Which types of fonts are best suitable for titles and headlines",
+    "options": ["Serif fonts", "Sans serif fonts", "Text fonts", "Picture fonts"],
+    "answer": "Sans serif fonts"
+  },
+  {
+    "question": "To give a PowerPoint presentation to a large audience, you:",
+    "options": ["Set up your computer in a large auditorium, and click large, auditorium, OK", "Click the slide you wish the audience to see in normal view, then click the next slide, and so on.", "Choose either view, slide show or slide show, view show", "Slick slide show, OK"],
+    "answer": "Choose either view, slide show or slide show, view show"
+  },
+  {
+    "question": "Which of the following can you use to add times to the slides in a presentation",
+    "options": ["Slice Show menu", "Rehearse timing button", "Slide transition button", "All of the above"],
+    "answer": "Rehearse timing button"
+  },
+  {
+    "question": "Which of the following is not one of PowerPoint's views?",
+    "options": ["Slide show view", "Slide view", "Presentation view", "Outline view"],
+    "answer": "Presentation view"
+  },
+  {
+    "question": "Which PowerPoint view works best for adding slide transitions?",
+    "options": ["Slide show view", "Slide sorter view", "Slide view", "Notes view"],
+    "answer": "Slide sorter view"
+  },
+  {
+    "question": "Which of the following views is the best view to use when setting transition effects for all slides in a presentation",
+    "options": ["Slide sorter view", "Notes page view", "Slide view", "Outline view"],
+    "answer": "Slide sorter view"
+  },
+  {
+    "question": "Which option can be used to set custom timings for slides in a presentation?",
+    "options": ["Slider Timings", "Slider Timer", "Rehearsal", "Slide Show Setup"],
+    "answer": "Rehearsal"
+  },
+  {
+    "question": "Which of the following will not advance the slides in a slideshow view?",
+    "options": ["The esc key", "The space bar", "The enter key", "The mouse button"],
+    "answer": "The esc key"
+  },
+  {
+    "question": "To import text from a word document that uses headings into a PowerPoint presentation:",
+    "options": ["This cannot be done in PowerPoint", "Click Insert, Slides from Outline", "Click Import, Word Document Headings", "Click File, New, Presentation from Word Headings"],
+    "answer": "Click Insert, Slides from Outline"
+  },
+  {
+    "question": "Format painter",
+    "options": ["To paint pretty pictures on your slides", "To copy formatting from one object or piece of text and then apply it elsewhere", "To change the background color of your slides", "To paint pretty pictures on background of slides"],
+    "answer": "To copy formatting from one object or piece of text and then apply it elsewhere"
+  },
+  {
+    "question": "Slide show options available to the presenter include all of the following except",
+    "options": ["Transitions command", "Speaker notes command", "Meeting minder command", "Navigation commands"],
+    "answer": "Transitions command"
+  },
+  {
+    "question": "Which of the following is an example for automatic text formatting?",
+    "options": ["Underlining hyperlink", "Adjusting extra space", "Replacing two -'s with an hyphens", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Which of the following is not a way to create a new presentation?",
+    "options": ["Using the Scan-In Slides feature", "From scratch (create a blank presentation", "Using a template", "Using the auto content wizard"],
+    "answer": "Using the Scan-In Slides feature"
+  },
+  {
+    "question": "The quickest way to create a PowerPoint presentation is to use the",
+    "options": ["Word for windows templates", "Auto creation wizard", "Auto content wizard", "Presentation wizard"],
+    "answer": "Auto content wizard"
+  },
+  {
+    "question": "Which of the following can you format using buttons on the formatting toolbar?",
+    "options": ["Your hard drive", "Format painting", "Font color", "Underlining"],
+    "answer": "Font color"
+  },
+  {
+    "question": "Which option on the custom animation task pane allows you to apply a preset or custom motion path?",
+    "options": ["Add effect", "Emphasis", "Animate now", "All of the above"],
+    "answer": "Add effect"
+  },
+  {
+    "question": "What is the term used when a clip art image changes the direction of faces?",
+    "options": ["Group", "Flip", "Rotate", "All of the above"],
+    "answer": "Rotate"
+  },
+  {
+    "question": "The slide that is used to introduce a topic and set the tone for the presentation is called the",
+    "options": ["Table slide", "Graph slide", "Bullet slide", "Title slide"],
+    "answer": "Title slide"
+  },
+  {
+    "question": "Which of the following features should you use when typing in the notes text box?",
+    "options": ["Slide show", "Insert", "Slide master", "Zoom"],
+    "answer": "Zoom"
+  },
+  {
+    "question": "Which option allows you to select line, curve, freeform or scribble tools?",
+    "options": ["Create effect", "Insert motion path", "Draw custom path", "All of the above"],
+    "answer": "Draw custom path"
+  },
+  {
+    "question": "Which of the following should be used when you want to add a slide to an existing presentation?",
+    "options": ["File, add a new slide", "Insert, New slide", "File Open", "File, New"],
+    "answer": "Insert, New slide"
+  },
+  {
+    "question": "The size of the organization chart object",
+    "options": ["Is determined by the presentation design and cannot be changed", "Is determined by the presentation design but can be changed in PowerPoint", "Is dependent on the amount of text within the organization chart", "b and c"],
+    "answer": "b and c"
+  },
+  {
+    "question": "which of the following is the default page setup orientation of slide in PowerPoint",
+    "options": ["Vertical", "Landscape", "Portrait", "None of above"],
+    "answer": "Landscape"
+  },
+  {
+    "question": "Want a PowerPoint photo album slide show to play continuously?",
+    "options": ["Use random slide transitions", "Launch an online broadcast", "Loop continuously", "All of the above"],
+    "answer": "Loop continuously"
+  },
+  {
+    "question": "What is defined by the handout master?",
+    "options": ["Slide formatting", "Layout of audience handout notes", "Handout content formatting for Microsoft word export", "All of above"],
+    "answer": "Layout of audience handout notes"
+  },
+  {
+    "question": "Which of the following tool enables you to add text to a slide without using the standard placeholders?",
+    "options": ["Text tool box", "Line tool", "Drawing tool", "Auto shapes tool"],
+    "answer": "Text tool box"
+  },
+  {
+    "question": "In notes master view, how do you modify the font size of text for all master notes of a presentation?",
+    "options": ["Modify the slide design", "Modify the notes master layout", "Modify the text within the body placeholder", "All of the above"],
+    "answer": "Modify the text within the body placeholder"
+  },
+  {
+    "question": "Want your logo in the same position on every slide, automatically? Insert it on the",
+    "options": ["Handout master", "Notes master", "Slide master", "All of the above"],
+    "answer": "Slide master"
+  },
+  {
+    "question": "Which of the following views is the best view to use when setting transition effects for all slides in a presentation?",
+    "options": ["Slide sorter view", "Notes pages view", "Slide view", "Outline view"],
+    "answer": "Slide sorter view"
+  },
+  {
+    "question": "Objects on the slide that hold text are called",
+    "options": ["Placeholders", "Object holders", "Auto layouts", "All of the above"],
+    "answer": "Placeholders"
+  },
+  {
+    "question": "Which of the following provides a means of printing out feature notes with a miniature slide on a printed page?",
+    "options": ["Slide with animation", "Outline view", "Notes page", "Audience handout"],
+    "answer": "Audience handout"
+  },
+  {
+    "question": "In normal view, how can you quickly change to handout master view?",
+    "options": ["Click the outline tab and select handout master view", "Press the shift key and click the handout master view button", "On the view menu, click slide sorter, and click handouts.", "All of above"],
+    "answer": "Press the shift key and click the handout master view button"
+  },
+  {
+    "question": "How can you quickly reinstate a deleted footer placeholder in master view?",
+    "options": ["Create a new slide master", "Re-apply the footer placeholder", "Re-apply the slide layout", "All of the above"],
+    "answer": "Re-apply the footer placeholder"
+  },
+  {
+    "question": "Which of the following can you use to add times to the slides in a presentation?",
+    "options": ["Slide show menu", "Rehearse timings button", "Slide transition button", "All of the above"],
+    "answer": "Rehearse timings button"
+  },
+  {
+    "question": "To select all of the boxes of an organization chart",
+    "options": ["Clicking and edit and select all", "Right click the chart background and then click select all", "Press and hold the SHIFT key and click each box", "All of above"],
+    "answer": "All of above"
+  },
+  {
+    "question": "You can show the shortcut menu during the slide show by",
+    "options": ["Clicking the shortcut button on the formatting toolbar", "Right clicking the current slide", "Clicking an icon on the current slide", "a and b"],
+    "answer": "Right clicking the current slide"
+  },
+  {
+    "question": "Auto clipart is a feature that",
+    "options": ["Automatically places clipart in your presentation", "Scans your presentation for incorrect spelling in your words on each slide", "Scans your presentation for incorrect spelling in Word Arts objects", "All of above"],
+    "answer": "Automatically places clipart in your presentation"
+  },
+  {
+    "question": "To edit the text within the boxes of an organization chart, you",
+    "options": ["Select the box and text, then make changes", "Select the box, then make the changes", "Highlight the text, them make the changes", "a and b both"],
+    "answer": "a and b both"
+  },
+  {
+    "question": "Which command brings you to the first slide in your presentation?",
+    "options": ["Next slide button", "Page up", "Ctrl + Home", "Ctrl + End"],
+    "answer": "Ctrl + Home"
+  },
+  {
+    "question": "Which of the following allow you to select more than one slide in a presentation?",
+    "options": ["Alt + Click each slide", "Shift + drag each slide", "Shift + Click each slide", "Ctrl + Click each slide"],
+    "answer": "Shift + Click each slide"
+  },
+  {
+    "question": "The view that displays the slides on a presentation as miniature representations of the slides is called",
+    "options": ["Slide show", "Slide sorter view", "Notes page view", "Outline view"],
+    "answer": "Slide sorter view"
+  },
+  {
+    "question": "The PowerPoint view that displays only text (title and bullets) is",
+    "options": ["Slide show", "Slide sorter view", "Notes page view", "Outline view"],
+    "answer": "Outline view"
+  },
+  {
+    "question": "Which of the following presentation elements can you modify using the slide master?",
+    "options": ["Slide comments", "Slide transitions", "Speaker note font and color", "All of above"],
+    "answer": "Slide transitions"
+  },
+  {
+    "question": "Which of the following provides a printed copy of your presentation?",
+    "options": ["Outline", "Speaker notes", "Audience handouts", "All of the above"],
+    "answer": "Audience handouts"
+  },
+  {
+    "question": "Slide show options available to the presenter include all of the following except",
+    "options": ["Transitions command", "Speaker notes command", "Meeting reminder command", "Navigation commands"],
+    "answer": "Transitions command"
+  },
+  {
+    "question": "Presentation designs regulate the formatting and layout for the slide and are commonly called",
+    "options": ["Design plates", "Templates", "Placeholders", "Blueprints"],
+    "answer": "Templates"
+  },
+  {
+    "question": "Which of the following bypasses the print dialog box when printing individual slides or an entire presentation?",
+    "options": ["File, print, preview", "The print button", "File, print", "Ctrl + p"],
+    "answer": "The print button"
+  },
+  {
+    "question": "To add a header or footer to your handout, you can use",
+    "options": ["The title master", "The slide master", "The handout master", "All of above"],
+    "answer": "The handout master"
+  },
+  {
+    "question": "Which of the following will not advance the slides in a slide show view?",
+    "options": ["Esc key", "The spacebar", "The Enter key", "The mouse button"],
+    "answer": "Esc key"
+  },
+  {
+    "question": "What are lines, curve, freeform, and scribble?",
+    "options": ["Emphasis effects that can be applied to animations", "Types of custom motion paths", "Predefined entrance and exit effects", "All of the above"],
+    "answer": "Types of custom motion paths"
+  },
+  {
+    "question": "In Microsoft PowerPoint the entry effect as one slide replaces another in a show is called a (an)",
+    "options": ["Animation", "Slide transition", "Custom animation", "Preset animation"],
+    "answer": "Slide transition"
+  },
+   {
+    "question": "Comments on a presentation can record who wrote them and when they were added. What's the automatic way in PowerPoint2002?",
+    "options": ["Use online collaboration", "Use comments", "Use the notes page", "All of the above"],
+    "answer": "Use comments"
+  },
+  {
+    "question": "When using PowerPoint, to play a PowerPoint show for previewing the show, select",
+    "options": ["View, slide sorter", "View, slide", "View, slide show", "View outline"],
+    "answer": "View, slide show"
+  },
+  {
+    "question": "In Microsoft PowerPoint in order to see all the slides on one screen use",
+    "options": ["View, slide sorter", "View, slide", "View, master", "View, slide show"],
+    "answer": "View, slide sorter"
+  },
+  {
+    "question": "What's the best place to find animated images for your PowerPoint 2002 presentation?",
+    "options": ["Microsoft online", "Word clipart", "PowerPoint tools and ins", "All of the above"],
+    "answer": "Word clipart"
+  },
+  {
+    "question": "What's the easy way to apply varied animations to test on slides",
+    "options": ["Apply effects in the custom animation text pane", "Apply an animation scheme", "Customize bullets with animated clipart", "All of above"],
+    "answer": "Apply an animation scheme"
+  },
+  {
+    "question": "Using a custom animation effect, how do you make text appear on a slide by letter",
+    "options": ["Apply the animation scheme fade in one by one.", "Apply an entrance effect, and then set it to by letter in the effect option dialog box", "Apply the fly in entrance to the text, and then set its speed to very slow.", "All of above"],
+    "answer": "Apply an entrance effect, and then set it to by letter in the effect option dialog box"
+  },
+  {
+    "question": "To exit the PowerPoint application, you should",
+    "options": ["Click the application minimize button", "Click the document close button", "Double click the application control menu icon", "Double click the document control menu icon"],
+    "answer": "Double click the application control menu icon"
+  },
+  {
+    "question": "You can create a new presentation by completing all of the following except:",
+    "options": ["Clicking the new button on the standard toolbar", "Clicking file, new", "Clicking file open", "Pressing Ctrl + N"],
+    "answer": "Clicking file open"
+  },
+  {
+    "question": "You have customized a design template in one presentation and you want to use it in another presentation. What the best way to do this?",
+    "options": ["Use the browse feature in the slide design task pane to find the file that has your design template and apply it to the current file.", "Copy and paste the slide with the design template you want to include the new presentation; inserted slide will inherit the design", "Save the presentation that has the design template with a new name, and then use a new file to your presentation", "All of the above."],
+    "answer": "Use the browse feature in the slide design task pane to find the file that has your design template and apply it to the current file."
+  },
+  {
+    "question": "Which of the following options in the printer dialog box would you select to print slides 5 and 12 in a presentation?",
+    "options": ["Slides", "Custom shows", "Current slide", "All"],
+    "answer": "Slides"
+  },
+  {
+    "question": "Which of the following toolbars provides different options in various master views?",
+    "options": ["Common tasks toolbar", "Drawing toolbar", "Formatting toolbar", "Standard toolbar"],
+    "answer": "Common tasks toolbar"
+  },
+  {
+    "question": "You can tell when an object is active because",
+    "options": ["The object is highlighted", "Eight small sizing handles appear surrounding the text", "A box frame appears surrounding the text", "b and c"],
+    "answer": "The object is highlighted"
+  },
+  {
+    "question": "Which of the following is not an option when printing handouts?",
+    "options": ["Six slides per page", "Five slides per page", "Three slides per page", "Two slides per page"],
+    "answer": "Five slides per page"
+  },
+  {
+    "question": "What's the best way to design the layout for your slides?",
+    "options": ["Create layouts for slides, handouts and notes using the Master Layout dialog box in slide master view", "For each new slide, select a layout from the Slide Layout task pane", "Apply templates from the Slide Design task pane", "None of above"],
+    "answer": "For each new slide, select a layout from the Slide Layout task pane"
+  },
+  {
+    "question": "Any and every command can be found on the",
+    "options": ["Drawing toolbar", "Formatting toolbar", "Standard toolbar", "Menu bar"],
+    "answer": "Menu bar"
+  },
+  {
+    "question": "The slide that is used to introduce a topic and set the tone for the presentation is called the",
+    "options": ["Table slide", "Graph slide", "Bullet slide", "Title slide"],
+    "answer": "Title slide"
+  },
+  {
+    "question": "How do you print your slides in a handout that includes lines for notes?",
+    "options": ["In the print dialog box, select handout and set the number of slides per page to 3", "In the print dialog box, select handout and set the number of slides per page, then select the include comment page option", "In the print dialog box select note page instead of handout", "All of above"],
+    "answer": "In the print dialog box, select handout and set the number of slides per page to 3"
+  },
+  {
+    "question": "Which of the following features should you use when typing in the notes text box?",
+    "options": ["Slide shows", "Insert", "Slide master", "Zoom"],
+    "answer": "Zoom"
+  },
+  {
+    "question": "Which of the following should be used when you want to add a slide to an existing presentation?",
+    "options": ["File, add a new slide", "Insert, new slide", "File, open", "File, new"],
+    "answer": "Insert, new slide"
+  },
+  {
+    "question": "Which of the following is the default page setup orientation footnote pages, outlines and handouts?",
+    "options": ["Vertical", "Landscape", "Portrait", "None of above"],
+    "answer": "Portrait"
+  },
+  {
+    "question": "Which of the following is the default page setup orientation for slides in PowerPoint?",
+    "options": ["Vertical", "Landscape", "Portrait", "None of above"],
+    "answer": "Landscape"
+  },
+  {
+    "question": "How can you get your photo album slide show to play continuously?",
+    "options": ["Use random slide transition", "Launch an online broadcast", "Loop continuously", "All of above"],
+    "answer": "Loop continuously"
+  },
+  {
+    "question": "The toolbars that are displayed by default in the PowerPoint window includes",
+    "options": ["Menu bar, standard toolbar, formatting toolbar, drawing toolbar", "Menu bar, standard toolbar, formatting toolbar, drawing toolbar, status bar", "Standard toolbar, formatting toolbar, drawing toolbar, status bar", "Menu bar, standard toolbar, status bar, drawing toolbar"],
+    "answer": "Menu bar, standard toolbar, formatting toolbar, drawing toolbar, status bar"
+  },
+  {
+    "question": "Objects on the slide that hold text are called",
+    "options": ["Placeholders", "Object holders", "Auto layout", "Text holders"],
+    "answer": "Placeholders"
+  },
+  {
+    "question": "You have got a bunch of digital holiday photo you want to put into a slide show. What the quickest method?",
+    "options": ["Apply a multiple-picture layout to several slides, and use the clipart icon on the slides to import your picture", "On the insert menu, point to the picture, click from file, and select your picture in a group for each slide", "On the insert menu, point the picture and click new photo album", "All of the above"],
+    "answer": "On the insert menu, point the picture and click new photo album"
+  },
+  {
+    "question": "How would you create the following diagram in PowerPoint",
+    "options": ["Use auto shapes and the drawing toolbar to create the diagram and design it", "Open the diagram gallery from the drawing toolbar and choose this diagram type", "Use the chart command on the insert menu to import the diagram", "All of above"],
+    "answer": "Open the diagram gallery from the drawing toolbar and choose this diagram type"
+  },
+  {
+    "question": "Which of the following provides a means of printing out features notes with a miniature slide on a printed page?",
+    "options": ["Slides with animation", "Outline view", "Notes page", "Audience handout"],
+    "answer": "Audience handout"
+  }
+] 

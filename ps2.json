@@ -1,0 +1,502 @@
+[
+  {
+    "question": "What are symbols used to identify items in a list?",
+    "options": ["Icons", "Markers", "Bullets", "Graphics"],
+    "answer": "Bullets"
+  },
+  {
+    "question": "Which command brings you to the first slide in your presentation?",
+    "options": ["Next slide button", "Page up", "Ctrl + home", "Ctrl + end"],
+    "answer": "Ctrl + home"
+  },
+  {
+    "question": "You were giving your presentation, and you need to click a slide that's few slides back. How do you get there?",
+    "options": ["Press ESC to get back into a normal view; click the slide thumbnail in normal view; then click the resume slide show button", "Press backspace until your desired slide", "Right click, point to go on the shortcut menu, point to by title, and click the slide you want to go to", "All of above"],
+    "answer": "Right click, point to go on the shortcut menu, point to by title, and click the slide you want to go to"
+  },
+  {
+    "question": "Which of the following should you do to bring a bullet back to a previous level?",
+    "options": ["Press the shift + tab keys", "Press the shift key", "Press the enter key", "Press the tab key"],
+    "answer": "Press the shift + tab keys"
+  },
+  {
+    "question": "Good design determines",
+    "options": ["Credibility", "Readability", "First impression", "All of above"],
+    "answer": "All of above"
+  },
+  {
+    "question": "To make a selection of slides on our presentation, use a different design template from the other slides, what do you do?",
+    "options": ["Select the slides thumbnails in that section, and apply a different color scheme", "Select the slide thumbnails in that section and apply a different design template", "Select one of the slide in the section you want to change, customize the fonts and colors, and use the format painter tool to apply those styles to the other slides in the section", "All of above"],
+    "answer": "Select the slide thumbnails in that section and apply a different design template"
+  },
+  {
+    "question": "Your presentation is ready to go, but you don't know if PowerPoint is installed on the computer, you will use to present with what's the safe way",
+    "options": ["Save your presentation as a web page", "Set up your presentation to be \"browse as a kiosk\"", "Use the Pack and Go wizard", "All of the above"],
+    "answer": "Use the Pack and Go wizard"
+  },
+  {
+    "question": "The view that displays the slides of a presentation as miniature representations of the slides is called",
+    "options": ["Slide show", "Slide sorter view", "Notes page view", "Outline view"],
+    "answer": "Slide sorter view"
+  },
+  {
+    "question": "The power point view that displays only text (title and bullets)is:",
+    "options": ["Slide show", "Slide sorter view", "Notes page view", "Outline view"],
+    "answer": "Outline view"
+  },
+  {
+    "question": "Which of the following provides a printed copy of your presentation?",
+    "options": ["Outlines", "Speaker notes", "Audience handouts", "All of above"],
+    "answer": "Audience handouts"
+  },
+  {
+    "question": "Presentation designs regulate the formatting and layout for the slide and are commonly called",
+    "options": ["Design templates", "Templates", "Placeholders", "Blueprints"],
+    "answer": "Templates"
+  },
+  {
+    "question": "Which of the following should you use if you want all the slides in the presentation to have the same look?",
+    "options": ["The slid layout option", "The add a slide option", "Outline view", "A presentation design template"],
+    "answer": "A presentation design template"
+  },
+  {
+    "question": "Line spacing refers to",
+    "options": ["The space between the lines of text", "The height of the line", "The length of the line", "a and c"],
+    "answer": "The space between the lines of text"
+  },
+  {
+    "question": "Which of the following uses the spelling and grammar feature to indicate an incorrect spelling?",
+    "options": ["The incorrect word appears in all capital letters", "The incorrect word has a wavy red line under it", "The incorrect word appears italicized", "The incorrect word appears bold"],
+    "answer": "The incorrect word has a wavy red line under it"
+  },
+  {
+    "question": "Which of the following bypasses the print dialog box when printing individual slides or an entire presentation?",
+    "options": ["File, Print Preview", "The print button", "File, print", "Ctrl + P"],
+    "answer": "The print button"
+  },
+  {
+    "question": "The handout master contains placeholders for all of the following except",
+    "options": ["Slide number", "Title", "Footer", "Header"],
+    "answer": "Title"
+  },
+  {
+    "question": "How do you add degrees of transparency to shapes such as arrows, so that the slide background shows though?",
+    "options": ["Use #D style 4 button on the drawing toolbar", "Use the Set Transparent Color button on the Picture toolbar", "Use the Transparency slider in the Format AutoShapes dialog box", "All of above"],
+    "answer": "Use the Transparency slider in the Format AutoShapes dialog box"
+  },
+  {
+    "question": "Material consisting of text and numbers is best presented as",
+    "options": ["A table slide", "A bullet slide", "A title slide", "All of above"],
+    "answer": "A table slide"
+  },
+  {
+    "question": "Which of the following displays when an image is selected?",
+    "options": ["Add clip art only if it relates to your topic", "Be sure to place at least one clipart image per slide", "Resize the image so it takes up as much space as your text", "A and b"],
+    "answer": "Resize the image so it takes up as much space as your text"
+  },
+  {
+    "question": "The Microsoft clip gallery allows you to",
+    "options": ["Add word art images to a slide", "Spell check your presentation", "Add clip art images to a slide or slides", "Add slides to a presentation"],
+    "answer": "Add clip art images to a slide or slides"
+  },
+  {
+    "question": "Which command select all object at one time when selecting multiple objects to be deleted?",
+    "options": ["Alt + a", "Ctrl + a", "Shift + Enter", "Edit, Select All"],
+    "answer": "Edit, Select All"
+  },
+  {
+    "question": "Auto clip art is a feature that",
+    "options": ["Automatically places clip art in your presentation", "Scans your presentation for incorrect spelling of words on each slide", "Scans your presentation for incorrect spelling in word art objects", "All of the above"],
+    "answer": "Automatically places clip art in your presentation"
+  },
+  {
+    "question": "To select all the boxes of an organization chart",
+    "options": ["Click edit, select all", "Right click the chart background click select all", "Press and hold the shift key and click each box", "All of the above"],
+    "answer": "Press and hold the shift key and click each box"
+  },
+  {
+    "question": "To adjust the width of table columns, you",
+    "options": ["Click table menu. Column width, then make adjustments", "Drag the vertical gridline between two columns", "Drag the column markers on the table ruler bar", "b and c"],
+    "answer": "b and c"
+  },
+  {
+    "question": "To add a new row to a table you would",
+    "options": ["click the insert rows command on the insert menu", "press the enter key", "click the insert rows button on the standard toolbar", "none of the above"],
+    "answer": "none of the above"
+  },
+  {
+    "question": "After moving a clip art image to a particular location on the slide, you can immediately reverse the action using the",
+    "options": ["Click the not do move object command on the edit menu", "Click on the undo button", "Click on redo button", "All of above"],
+    "answer": "Click on the undo button"
+  },
+  {
+    "question": "You can edit an embedded organization chart object by",
+    "options": ["Clicking the edit object", "Double clicking the organization chart object", "Right clicking the chart object, then clicking edit MS-Organization Chart object", "B and c"],
+    "answer": "B and c"
+  },
+  {
+    "question": "You edit an embedded table object by",
+    "options": ["Clicking the edit sub command of the document object command on the edit menu", "Double clicking the table object", "Right clicking the table object, then clicking edit document on the edit menu", "All of above"],
+    "answer": "All of above"
+  },
+  {
+    "question": "You can embed a Microsoft Word tale in a slide by",
+    "options": ["Clicking the insert new slide button on the standard toolbar, then double clicking table", "Clicking the insert Microsoft word table button on the formatting toolbar", "Clicking the insert Microsoft word table button on the standard toolbar", "A and c"],
+    "answer": "A and c"
+  },
+  {
+    "question": "You can embed an organization chart in a slide by",
+    "options": ["Clicking the object command on the edit menu", "Clicking the insert new slide button on the standard toolbar, then double clicking the organization chart auto layout", "Clicking the Ms organization chart button on the formatting toolbar", "Clicking the Ms organization chart button on the standard toolbar"],
+    "answer": "Clicking the insert new slide button on the standard toolbar, then double clicking the organization chart auto layout"
+  },
+  {
+    "question": "You can add multiple subordinates to a position by",
+    "options": ["Clicking the subordinate button as you press and hold shift", "Clicking the subordinate button each and every time you add a subordinate", "Clicking the subordinate button as many times as the desired boxes", "All of above"],
+    "answer": "All of above"
+  },
+  {
+    "question": "What is the name of the form used to input chart values?",
+    "options": ["Datasheet", "Microsoft Excel", "Microsoft graph", "Auto form"],
+    "answer": "Datasheet"
+  },
+  {
+    "question": "Which of the following you must first complete in order to delete an object?",
+    "options": ["Double click the image", "Select the image", "Resize the image", "Move the image to a new location"],
+    "answer": "Select the image"
+  },
+  {
+    "question": "What is the term used to described the separation of a clip art object into different parts so that it becomes a PowerPoint object?",
+    "options": ["Embedding", "Regrouping", "Ungrouping", "Grouping"],
+    "answer": "Ungrouping"
+  },
+  {
+    "question": "The auto shapes tool provides you with",
+    "options": ["Fancy text to place on your slide", "Commonly found shapes", "Any shape you want to add on a slide", "Clip art that is related to your presentation"],
+    "answer": "Commonly found shapes"
+  },
+  {
+    "question": "Which of the following should be used when you want to add a slide to an existing presentation?",
+    "options": ["File, add a new slide", "Insert, new slide", "File, open", "File, new"],
+    "answer": "Insert, new slide"
+  },
+  {
+    "question": "An organization has a president, vice president, managers and supervisors. On what level of an organization chart are the vice presidents",
+    "options": ["Fourth level", "Third level", "Second level", "First level"],
+    "answer": "Second level"
+  },
+  {
+    "question": "Which of the following includes special effects that can be applied to drawing objects?",
+    "options": ["Gradient fills", "Line color and style", "Rotating", "All of above"],
+    "answer": "Rotating"
+  },
+  {
+    "question": "What is the term used when you press and hold the left mouse key and move the mouse around the slide?",
+    "options": ["Highlighting", "Dragging", "Selecting", "b and c"],
+    "answer": "b and c"
+  },
+  {
+    "question": "The size of a table object",
+    "options": ["Is dependent on the amount of text within the table", "Is determined by the presentation design but can be changed", "Is determined by the presentation design and cannot be changed", "a and c"],
+    "answer": "Is determined by the presentation design but can be changed"
+  },
+  {
+    "question": "The size of an organization chart object",
+    "options": ["Is determined by the presentation design and cannot be changed", "Is determined by the presentation design but can be changed in PowerPoint", "Is dependent on the amount of text within the organization chart", "B and c"],
+    "answer": "B and c"
+  },
+  {
+    "question": "Which of the following format options should be used to display dollars on an axis?",
+    "options": ["Normal", "Percentage", "Currency", "Comma"],
+    "answer": "Currency"
+  },
+  {
+    "question": "To maintain the perspective (height and width ratio) of an object when resizing, you need to",
+    "options": ["Press and hold the shift key while dragging a corner sizing handle", "Press and hold the alt + ctrl keys while dragging a middle handle", "Drag a corner sizing handle", "A and c"],
+    "answer": "Press and hold the shift key while dragging a corner sizing handle"
+  },
+  {
+    "question": "Which of the following is/are true about rulers and guides?",
+    "options": ["Rulers and guides can be turned on or off", "Rulers and guides print on the slide", "Rulers and guides help place objects on the slide", "A and c"],
+    "answer": "A and c"
+  },
+  {
+    "question": "To edit the text within the boxes of an organization chart, you",
+    "options": ["Select the box and text, then make the changes", "Select the box, then make the changes", "Highlight the text, then make the changes", "Highlight the text then make the change"],
+    "answer": "Select the box and text, then make the changes"
+  },
+  {
+    "question": "Which of the following best describes serifs?",
+    "options": ["Serifs on characters help to differentiate between similar looking letters", "Serifs fonts are best for viewing test at a distance", "Serifs are fine cross strokes that appear at the bottom and top of a letter", "Serif font are very simple in appearance"],
+    "answer": "Serifs are fine cross strokes that appear at the bottom and top of a letter"
+  },
+  {
+    "question": "Which of the following options changes the fill color of an object back to the default color?",
+    "options": ["Template", "Automatic", "Patterns", "Fill colors"],
+    "answer": "Automatic"
+  },
+  {
+    "question": "What is the term used when a clip art image changes the direction it faces?",
+    "options": ["Group", "Flip", "Rotate", "a and b"],
+    "answer": "a and b"
+  },
+  {
+    "question": "Which of the following should you use to add shading to a drawing object on or an auto shape object?",
+    "options": ["Text box tool", "Line tool", "Fill color", "B and c"],
+    "answer": "B and c"
+  },
+  {
+    "question": "Which of the following tools enable you to add text to a slide without using the standard placeholders?",
+    "options": ["Text box tool", "Line tool;", "Fill color", "Auto shapes tool"],
+    "answer": "Text box tool"
+  },
+  {
+    "question": "A cell is defined as",
+    "options": ["The intersection of a column and a row", "An input box", "A rectangular marker", "All of the above"],
+    "answer": "The intersection of a column and a row"
+  },
+  {
+    "question": "Which of the following must be used with the mouse when you want to resize an image from the center and keep it proportioned?",
+    "options": ["The space bar", "The alt key", "The ctrl key", "The shift key"],
+    "answer": "The ctrl key"
+  },
+  {
+    "question": "Which of the following should be used with the mouse when you want to draw a perfect shape?",
+    "options": ["The spacebar", "The alt key", "The ctrl key", "The shift key"],
+    "answer": "The shift key"
+  },
+  {
+    "question": "What will happen if you release the mouse button before releasing the shift key when you draw a square?",
+    "options": ["The square will not be a perfect square", "The square will not be at the center of the slide", "The square will be smaller", "The square will be larger"],
+    "answer": "The square will not be a perfect square"
+  },
+  {
+    "question": "On which part of the chart are the values entered in a datasheet displayed?",
+    "options": ["The title area", "The legend", "The y-axis", "The x-axis"],
+    "answer": "The y-axis"
+  },
+  {
+    "question": "In order to edit a chart, you can",
+    "options": ["Triple click the chart object", "Click and drag the chart object", "Double click the chart object", "Click the chart objects"],
+    "answer": "Double click the chart object"
+  },
+  {
+    "question": "When an image is selected, it displays which of the following?",
+    "options": ["Two corner handles", "Six middle handles", "Eight sizing handles", "Six boxes"],
+    "answer": "Eight sizing handles"
+  },
+  {
+    "question": "The maximum zoom percentage in Microsoft PowerPoint is",
+    "options": ["100%", "200%", "400%", "500%"],
+    "answer": "400%"
+  },
+  {
+    "question": "PowerPoint 2007 has.... Number of views",
+    "options": ["3", "4", "5", "6"],
+    "answer": "4"
+  },
+  {
+    "question": "Press animation effects allows you to",
+    "options": ["Add clip art images to your slides", "Create a custom transition to the next slide", "Show bullet items as they are discussed", "None of above"],
+    "answer": "Create a custom transition to the next slide"
+  },
+  {
+    "question": "Which of the following features allows you to view slides in a slide show without manually advancing each slide?",
+    "options": ["Adding build effects", "Setting slide times", "Adding transitions", "All of these"],
+    "answer": "Setting slide times"
+  },
+  {
+    "question": "Animation schemes can be applied to ..... in the presentation",
+    "options": ["All slides", "Select slides", "Current slide", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Which of the following feature allows you to select more than one slide in slide sorter view?",
+    "options": ["Alt + Click each slide", "Shift + drag each slide", "Shift + Click each slide", "Ctrl + Click each slide"],
+    "answer": "Shift + Click each slide"
+  },
+  {
+    "question": "One thing the common tasks button allows you to do is",
+    "options": ["Apply a design template to a slide", "Insert a new slide", "Choose a new layout for a slide", "All of above"],
+    "answer": "All of above"
+  },
+  {
+    "question": "A file which contains readymade styles that can be used for a presentations is called",
+    "options": ["Auto style", "Template", "Wizard", "Pre-formatting"],
+    "answer": "Template"
+  },
+  {
+    "question": "Which key deletes text before, or the left of, the insertion point?",
+    "options": ["Backspace", "Page up", "Delete", "Page down"],
+    "answer": "Backspace"
+  },
+  {
+    "question": "Which of the following is not a transition effect?",
+    "options": ["Blinks diagonal", "Dissolve", "Fade through black", "Blinds vertical"],
+    "answer": "Blinks diagonal"
+  },
+  {
+    "question": "To create a PowerPoint presentation from a template",
+    "options": ["Click File, New, select the presentations tab and choose a template", "Click File, New Template and choose a template", "Import a presentation template from PowerPoint's template wizard", "Click Create Template from scratch, Now"],
+    "answer": "Click File, New, select the presentations tab and choose a template"
+  },
+  {
+    "question": "To save a presentation you",
+    "options": ["Click save on the windows start button", "Press Ctrl + F5", "Select File, Save from the menu", "Click the saver button on the formatting toolbar"],
+    "answer": "Select File, Save from the menu"
+  },
+  {
+    "question": "To change font size of a selected slide title, you?",
+    "options": ["Click the toolbars font dropdown arrow and choose the font you prefer", "Click format, title and choose a font from the font tab", "Click the toolbar's increase font size button", "Click title, new font, ok."],
+    "answer": "Click the toolbar's increase font size button"
+  },
+  {
+    "question": "Spelling and thesaurus are in tab.........",
+    "options": ["Home tab", "Insert tab", "Review tab", "View tab"],
+    "answer": "Review tab"
+  },
+    {
+    "question": "You can show the shortcut menu during the slide show by",
+    "options": ["Clicking the shortcut button in the formatting toolbar", "Right clicking the current slide", "Clicking an icon on the current slide", "A and b"],
+    "answer": "Right clicking the current slide"
+  },
+  {
+    "question": "To insert a new slide in the current presentation, we can choose",
+    "options": ["Ctrl + M", "Ctrl + N", "Ctrl + O", "Ctrl + F"],
+    "answer": "Ctrl + M"
+  },
+  {
+    "question": "Microsoft PowerPoint is a",
+    "options": ["Database program", "Spreadsheet program", "Presentation program", "Word processing program"],
+    "answer": "Presentation program"
+  },
+  {
+    "question": "What is the name of the form used to input chart values?",
+    "options": ["Datasheet", "Microsoft Excel", "Microsoft graph", "Auto form"],
+    "answer": "Datasheet"
+  },
+  {
+    "question": "Right clicking something in PowerPoint",
+    "options": ["Deletes the object", "Selects the object", "Opens a shortcut menu listing for the object", "Nothing he right mouse button for operation"],
+    "answer": "Opens a shortcut menu listing for the object"
+  },
+  {
+    "question": "After choosing a predefine template... option has to be chosen to change a background color",
+    "options": ["Design template", "Color scheme", "Animation scheme", "Color effects"],
+    "answer": "Color scheme"
+  },
+  {
+    "question": "Ellipse Motion is a predefined ....",
+    "options": ["Design template", "Color scheme", "Animation scheme", "None of these"],
+    "answer": "Animation scheme"
+  },
+  {
+    "question": "Block arrows, stars and banners, and callouts are all examples of",
+    "options": ["Different types of children's building blocks", "Auto Shape categories", "Clip art categories located in the Microsoft Clip Gallery", "More technical terms that I don't understand"],
+    "answer": "Auto Shape categories"
+  },
+  {
+    "question": "We can replace a font on all slides with another font using the.... option",
+    "options": ["Edit, Fonts", "Tools, Fonts", "Tools, Replace Fonts", "Format, Replace Fonts"],
+    "answer": "Format, Replace Fonts"
+  },
+  {
+    "question": "Special effects used to introduce slides in a presentation are called",
+    "options": ["Effects", "Custom animations", "Transitions", "Preset animations"],
+    "answer": "Transitions"
+  },
+  {
+    "question": "PowerPoint can display data from which of the following add-in software of MS-Office",
+    "options": ["Equation editor", "Organization chart", "Photo album", "All of these"],
+    "answer": "All of these"
+  },
+  {
+    "question": "Which of the following fill effects can you use for the slide background?",
+    "options": ["Gradient", "Texture", "Picture", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Which of the following statements is not true?",
+    "options": ["Holding down the Shift key while you draw an object creates perfect squares, circles and straight lines", "The text in a text box can't be formatted", "The drawing toolbar contains tools for drawing shapes, lines, arrows, and more", "Ctrl+S save the document"],
+    "answer": "The text in a text box can't be formatted"
+  },
+  {
+    "question": "Which key on the keyboard can be used to view slide show",
+    "options": ["F1", "F2", "F5", "F10"],
+    "answer": "F5"
+  },
+  {
+    "question": "A chart can be put as a part of the presentation using",
+    "options": ["Insert -> Chart", "Insert->Pictures->Chart", "Edit -> Chart", "View -> Chart"],
+    "answer": "Insert->Pictures->Chart"
+  },
+  {
+    "question": "The arrangement of elements such as Title and Subtitle text, pictures, tables etc, is called",
+    "options": ["Layout", "Presentation", "Design", "Scheme"],
+    "answer": "Layout"
+  },
+  {
+    "question": "Which of the following can you use to add times to the slides in a presentation?",
+    "options": ["Microsoft graph", "Microsoft Table", "Microsoft Excel", "Microsoft Word"],
+    "answer": "Microsoft graph"
+  },
+  {
+    "question": "Which view in PowerPoint can be used to enter speaker comments?",
+    "options": ["Normal", "Slide show", "Slide sorter", "Notes page view"],
+    "answer": "Notes page view"
+  },
+  {
+    "question": "The best way to insert a new slide in a presentation is to use the",
+    "options": ["Normal view", "Special view", "Slide show view", "Slide sorter view"],
+    "answer": "Slide sorter view"
+  },
+  {
+    "question": "Which is the best view for getting your thoughts for a presentation out on the computer?",
+    "options": ["Outline view", "Notes page view", "Slide sorter view", "Slide view"],
+    "answer": "Outline view"
+  },
+  {
+    "question": "The boxes that are displayed to indicate that the text, pictures or objects are placed in it is called ....",
+    "options": ["Placeholder", "Auto text", "Text box", "Word art"],
+    "answer": "Placeholder"
+  },
+  {
+    "question": "Which of the following is not a feature of PowerPoint?",
+    "options": ["Printing transparencies", "Printing the speaker's notes along with slide images", "Linking a slide transition with a laser pointer", "Drawing with a pen"],
+    "answer": "Linking a slide transition with a laser pointer"
+  },
+  {
+    "question": "Which of the following are types of sound files?",
+    "options": ["LOG files", "DAT files", "WAV files", "DRV files"],
+    "answer": "WAV files"
+  },
+  {
+    "question": "Which option can be used to create a new slide show with the current slides but presented in a different order",
+    "options": ["Rehearsal", "Custom slider show", "Slide show setup", "Slide show view"],
+    "answer": "Custom slider show"
+  },
+  {
+    "question": "Which of the following are actions you can assign to an action button or slide object?",
+    "options": ["Run a macro", "Play a sound", "Hyper link", "All of above"],
+    "answer": "All of above"
+  },
+  {
+    "question": "Which option in PowerPoint allows to carry slides from one computer to another?",
+    "options": ["Save As", "Save and Go", "Pack and Go", "Web and Go"],
+    "answer": "Pack and Go"
+  },
+  {
+    "question": "Which type of font is best suitable for large amount of text?",
+    "options": ["Serif fonts", "Sans serif fonts", "Text fonts", "Picture fonts"],
+    "answer": "Serif fonts"
+  },
+  {
+    "question": "Page setup for slide is available on:",
+    "options": ["View menu", "Home Menu", "Design Menu", "Insert Menu"],
+    "answer": "Design Menu"
+  },
+  {
+    "question": "Where from you can insert shapes in your slide?",
+    "options": ["Home Menu", "Formatting menu", "Design menu", "All of the above"],
+    "answer": "Home Menu"
+  }
+]
